@@ -1,0 +1,6 @@
+name = "frontend-next-js"
+version = "1.0.0"
+description = "Comprehensive Next.js frontend development prompt"
+author = "mctx-registry"
+repository = "https://github.com/mctx-registry/frontend-next-js"
+context_file = "context.txt"
